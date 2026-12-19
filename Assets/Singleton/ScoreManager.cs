@@ -10,6 +10,5 @@ namespace Patterns.Creational.Singleton
         }
     }
 
-    // From another script:
-    // ScoreManager.Instance.UpdateScore(100);
+    //ScoreManager.Instance.UpdateScore(100);
 }

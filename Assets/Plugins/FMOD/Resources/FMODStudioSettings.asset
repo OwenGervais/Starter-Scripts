@@ -378,10 +378,10 @@ MonoBehaviour:
   m_Name: FMODStudioSettings
   m_EditorClassIdentifier: FMODUnity::FMODUnity.Settings
   switchSettingsMigration: 1
-  HasSourceProject: 0
-  HasPlatforms: 0
-  sourceProjectPath: 
-  sourceBankPath: C:/Users/Oweng/Documents/FMOD Studio/examples/Build/Desktop
+  HasSourceProject: 1
+  HasPlatforms: 1
+  sourceProjectPath: C:/Users/Oweng/Documents/FMOD Studio/examples/Examples.fspro
+  sourceBankPath: C:/Users/Oweng/Documents/FMOD Studio/examples/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
@@ -428,18 +428,18 @@ MonoBehaviour:
   HideSetupWizard: 1
   LastEventReferenceScanVersion: 131861
   Platforms:
-  - {fileID: 1157067199628870535}
-  - {fileID: -191510540212410483}
-  - {fileID: 7260559479844511739}
-  - {fileID: -3164703659928582907}
-  - {fileID: -4008691681940732259}
   - {fileID: -5402395226160353094}
-  - {fileID: 3461809721098573569}
-  - {fileID: 8124815544816178450}
-  - {fileID: 4820532278337888921}
-  - {fileID: 8131028660069107800}
-  - {fileID: 7816747831154677315}
   - {fileID: -4710357986604709430}
+  - {fileID: -4008691681940732259}
+  - {fileID: -3164703659928582907}
+  - {fileID: -191510540212410483}
+  - {fileID: 1157067199628870535}
+  - {fileID: 3461809721098573569}
+  - {fileID: 4820532278337888921}
+  - {fileID: 7260559479844511739}
+  - {fileID: 7816747831154677315}
+  - {fileID: 8124815544816178450}
+  - {fileID: 8131028660069107800}
   MigratedPlatforms: 060000000a0000000000000015000000050000000b0000000900000012000000080000000c0000000200000001000000i
 --- !u!114 &1157067199628870535
 MonoBehaviour:
@@ -803,15 +803,15 @@ MonoBehaviour:
     HasValue: 0
   displaySortOrder: 0
   childIdentifiers:
-  - c88d16e5272a4e241b0ef0ac2e53b73d
-  - b7716510a1f36934c87976f3a81dbf3d
-  - de700ef3f37a49b58a57ae3addf01ad9
-  - 46fbfdf3fc43db0458918377fd40293e
-  - fd7c55dab0fce234b8c25f6ffca523c1
   - 0f8eb3f400726694eb47beb1a9f94ce8
+  - fd7c55dab0fce234b8c25f6ffca523c1
+  - 46fbfdf3fc43db0458918377fd40293e
+  - b7716510a1f36934c87976f3a81dbf3d
+  - c88d16e5272a4e241b0ef0ac2e53b73d
   - 52eb9df5db46521439908db3a29a1bbb
-  - e7a046c753c3c3d4aacc91f6597f310d
   - 2c5177b11d81d824dbb064f9ac8527da
+  - de700ef3f37a49b58a57ae3addf01ad9
+  - e7a046c753c3c3d4aacc91f6597f310d
   - 2fea114e74ecf3c4f920e1d5cc1c4c40
   codecChannels:
     Value: []
